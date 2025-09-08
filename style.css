@@ -1,0 +1,146 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  /* font-family: "Lexend Deca"; */
+}
+
+.wrapper {
+  width: 100vw;
+  height: 100vh;
+  background-color: hsl(0, 0%, 95%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  width: 60%;
+  height: 400px;
+  /* background-color: red; */
+  display: flex;
+  justify-content: center;
+  color: white;
+}
+
+.box {
+  width: 33%;
+  height: 400px;
+  /* background-color: hsl(31, 77%, 52%); */
+  padding: 25px;
+  box-sizing: border-box;
+}
+
+.box1 {
+  background-color: hsl(31, 77%, 52%);
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+}
+
+.box2 {
+  background-color: hsl(184, 100%, 22%);
+}
+
+.box3 {
+  background-color: hsl(179, 100%, 13%);
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+
+.name {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  margin-top: 40px;
+}
+
+.review {
+  margin-bottom: 50px;
+}
+
+.more {
+  width: 100px;
+  height: 30px;
+  padding: 5px;
+  background-color: white;
+  border-radius: 15px;
+  text-align: center;
+  box-sizing: border-box;
+  margin-top: 70px;
+}
+
+.more:hover {
+  background: none;
+  cursor: pointer;
+  border: 1px solid white;
+}
+
+.text1 {
+  color: hsl(31, 77%, 52%);
+}
+
+.text2 {
+  color: hsl(184, 100%, 22%);
+}
+
+.text3 {
+  color: hsl(179, 100%, 13%);
+}
+
+.text1:hover {
+  color: white;
+}
+
+.text2:hover {
+  color: white;
+}
+
+.text3 :hover {
+  color: white;
+}
+
+/* mobile */
+@media screen and (max-width: 450px) {
+  .wrapper {
+    height: 1100px;
+  }
+
+  .container {
+    display: block;
+    height: auto;
+  }
+
+  .box {
+    width: 100%;
+    height: 350px;
+    /* background-color: hsl(31, 77%, 52%); */
+    /* padding: 25px; */
+    box-sizing: border-box;
+  }
+
+  .box1 {
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-bottom-left-radius: 0px;
+  }
+
+  .box3 {
+    border-bottom-left-radius: 10px;
+    border-top-right-radius: 0px;
+    border-bottom-right-radius: 10px;
+  }
+
+  .name {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    margin-top: 30px;
+  }
+
+  .review {
+    margin-bottom: 40px;
+  }
+
+  .more {
+    margin-top: 50px;
+  }
+}
